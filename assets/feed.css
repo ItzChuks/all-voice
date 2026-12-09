@@ -283,3 +283,8 @@
 .post.compact .audio-wave{ height:44px; gap:3px; }
 .post.compact .post-tags{ padding:0 14px 14px; }
 .post.compact .post-act[data-copy]{ display:none; }
+
+/* ---- episode grid on a single show page ---- */
+.show-ep-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; align-items:start; }
+@media (max-width:960px){ .show-ep-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; } }
+@media (max-width:560px){ .show-ep-grid{ grid-template-columns:1fr; } }
